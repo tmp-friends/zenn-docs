@@ -86,11 +86,7 @@ import polars as pl
 
 
 def load_user_events(parquet_dir: Path) -> pl.DataFrame:
-    return pl.read_parquet(parquet_dir).with_columns(
-        pl.col("global_content_idxs").cast(pl.List(pl.Int32)),
-        pl.col("global_action_idxs").cast(pl.List(pl.Int32)),
-        pl.col("global_sales_prices").cast(pl.List(pl.Float32)),
-    )
+    return pl.read_parquet(parquet_dir)
 ```
 
 こうして、BigQuery での整形、ファイル転送、RAM への読み込みを学習前に済ませます。次に残った問題は、RAM 上のデータから GPU の入力を作る処理でした。
