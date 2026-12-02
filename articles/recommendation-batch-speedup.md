@@ -1,5 +1,5 @@
 ---
-title: "レコメンドモデルのバッチ処理を高速化した6つの工夫"
+title: "レコメンドモデルの学習・推論を高速化した6つの工夫"
 emoji: "⚡"
 type: "tech"
 topics: ["機械学習", "レコメンド", "bigquery", "polars", "pytorch"]
