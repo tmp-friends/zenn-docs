@@ -1,9 +1,9 @@
 ---
-title: "レコメンドモデルのバッチを高速化した6つの工夫"
+title: "レコメンドモデルのバッチ処理を高速化した6つの工夫"
 emoji: "⚡"
 type: "tech"
-topics: ["bigquery", "polars", "pytorch", "機械学習", "レコメンド"]
-published: false
+topics: ["機械学習", "レコメンド", "bigquery", "polars", "pytorch"]
+published: true
 publication_name: "dmmdata"
 ---
 
@@ -34,8 +34,8 @@ DMM.com のデータサイエンス&AIグループで、レコメンドシステ
 
 前提は次のとおりです。
 
-- モデル：Two-Tower 構成。User Tower では、複数サービスをまたいだ行動系列を Transformer でエンコードする。[^1]
-- 実行環境：データは BigQuery にあり、学習と推論は Vertex AI の GPU ジョブで実行する。[^2]
+- モデル: Two-Tower 構成。User Tower では、複数サービスをまたいだ行動系列を Transformer でエンコードする。[^1]
+- 実行環境: データは BigQuery にあり、学習と推論は Vertex AI の GPU ジョブで実行する。[^2]
 
 ## 1. BigQuery で系列を作り、Parquet に書き出す
 
