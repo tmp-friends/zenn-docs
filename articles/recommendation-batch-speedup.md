@@ -270,6 +270,7 @@ with ThreadPoolExecutor(max_workers=1) as executor:
 ## 参考資料
 
 - [Hugging Face Transformers: Optimization Overview](https://huggingface.co/docs/transformers/main/optimization_overview)
+- [PyTorch Tutorials: Getting Started with Distributed Data Parallel](https://docs.pytorch.org/tutorials/intermediate/ddp_tutorial.html)
 
 [^1]: [Grok-based Transformer の構成要素を取り入れて Two-Tower モデルを改善する](https://zenn.dev/dmmdata/articles/grok-based-transformer-tuning)
 [^2]: [Vertex AI PipelinesによるMLバッチ基盤の運用](https://developersblog.dmm.com/entry/2025/12/19/113000)
