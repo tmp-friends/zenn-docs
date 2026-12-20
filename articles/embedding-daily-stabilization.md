@@ -2,7 +2,7 @@
 title: "Embedding の日次安定化で Reranking の性能を改善する"
 emoji: "🧭"
 type: "tech"
-topics: ["機械学習", "レコメンド", "embedding", "lightgbm"]
+topics: ["機械学習", "レコメンド", "embedding", "math", "python"]
 published: false
 publication_name: "dmmdata"
 ---
