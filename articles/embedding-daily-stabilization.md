@@ -13,7 +13,7 @@ publication_name: "dmmdata"
 
 DMM.com のデータサイエンス&AIグループで、レコメンドシステムの開発を担当している寺井です。
 
-RecSys'25 で Netflix が提案していた手法[^1]を参考に、日次再学習でずれた Embedding の座標系を揃えると、Reranking モデルの精度がどう変わるかを検証しました。
+RecSys'25 で Netflix が提案していた手法[^1]を参考に、日次再学習でずれた Embedding の座標系を揃えると、Reranking モデルの精度がどう変わるのかを検証しました。
 
 オフライン評価では、収益を加味したランキング指標 **revenueDCG@10** が **8.38% 改善**しました。
 
