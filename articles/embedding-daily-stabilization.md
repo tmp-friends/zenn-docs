@@ -87,6 +87,16 @@ $$
 *直交変換前後の共通アイテムの位置*
 
 次に、当日の全ユーザと全アイテムに同じ $\Omega$ を掛けます。
+$\Omega\Omega^\top = I$ なので、この変換でも内積は変わりません。
+
+$$
+(U'\Omega)(V'\Omega)^\top
+= U'\underbrace{\Omega\Omega^\top}_{I}(V')^\top
+= UV^\top
+$$
+
+:::details OLRES の実装例
+Orthogonal Procrustes では、次の手順で直交行列 $\Omega$ を求め、当日の Embedding に適用します。
 
 ```mermaid
 flowchart TD
@@ -97,15 +107,6 @@ flowchart TD
     D --> V["全アイテム V′ × Ω"]
 ```
 
-$\Omega\Omega^\top = I$ なので、この変換でも内積は変わりません。
-
-$$
-(U'\Omega)(V'\Omega)^\top
-= U'\underbrace{\Omega\Omega^\top}_{I}(V')^\top
-= UV^\top
-$$
-
-:::details OLRES の実装例
 ```python
 import numpy as np
 
